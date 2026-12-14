@@ -1,0 +1,54 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../views/**/*.blade.php';
+
+@theme {
+    --font-sans: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
+    --color-midnight: #10172B;
+    --color-midnight-light: #18223c;
+    --color-midnight-dark: #0a0f1d;
+    --color-brand-violet: #7867F5;
+    --color-brand-violet-hover: #6755e3;
+    --color-brand-mint: #22BFA3;
+    --color-brand-mint-hover: #1ca58d;
+    --color-cloud: #f3f0e9;
+    --color-parchment: #f8f6f1;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+::selection {
+    color: #fff;
+    background: #6755e3;
+}
+
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #f3f0e9;
+}
+::-webkit-scrollbar-thumb {
+    background: #b8b8c5;
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #85869a;
+}
+
+[data-aos] {
+    will-change: transform, opacity;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    [data-aos] {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+    }
+}
